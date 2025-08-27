@@ -1,0 +1,5 @@
+# build artifacts / binaries
+my_programs/build/
+*.dll
+*.lib
+*.pdb

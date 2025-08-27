@@ -1,0 +1,340 @@
+{
+  "items": [
+    {
+      "id": "text_5",
+      "bbox": [
+        771,
+        1451,
+        877,
+        1535
+      ],
+      "ocr_text": "う",
+      "revised_text": "う",
+      "confidence": 14.6,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_6",
+      "bbox": [
+        996,
+        1443,
+        1279,
+        1588
+      ],
+      "ocr_text": "て きい",
+      "revised_text": "て きい",
+      "confidence": 27.0,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_7",
+      "bbox": [
+        589,
+        1382,
+        775,
+        1555
+      ],
+      "ocr_text": "<r",
+      "revised_text": "<r",
+      "confidence": 13.0,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_10",
+      "bbox": [
+        742,
+        1232,
+        1296,
+        1390
+      ],
+      "ocr_text": "ドド 上 め 7",
+      "revised_text": "ドド 上 め 7",
+      "confidence": 10.5,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_11",
+      "bbox": [
+        577,
+        1174,
+        760,
+        1346
+      ],
+      "ocr_text": "&",
+      "revised_text": "&",
+      "confidence": 3.8,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_13",
+      "bbox": [
+        514,
+        1149,
+        618,
+        1354
+      ],
+      "ocr_text": "(.",
+      "revised_text": "(.",
+      "confidence": 14.2,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_14",
+      "bbox": [
+        155,
+        1125,
+        412,
+        1246
+      ],
+      "ocr_text": "(CAL",
+      "revised_text": "(CAL",
+      "confidence": 12.6,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_16",
+      "bbox": [
+        854,
+        965,
+        1042,
+        1128
+      ],
+      "ocr_text": "zg",
+      "revised_text": "zg",
+      "confidence": -0.8,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_17",
+      "bbox": [
+        648,
+        949,
+        849,
+        1136
+      ],
+      "ocr_text": "4X",
+      "revised_text": "4X",
+      "confidence": 17.4,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_18",
+      "bbox": [
+        18,
+        925,
+        192,
+        1057
+      ],
+      "ocr_text": "Cy",
+      "revised_text": "Cy",
+      "confidence": 9.0,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_19",
+      "bbox": [
+        388,
+        916,
+        604,
+        1094
+      ],
+      "ocr_text": "iT",
+      "revised_text": "iT",
+      "confidence": 4.6,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_20",
+      "bbox": [
+        198,
+        913,
+        391,
+        1067
+      ],
+      "ocr_text": "7",
+      "revised_text": "7",
+      "confidence": 4.4,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_23",
+      "bbox": [
+        765,
+        745,
+        890,
+        806
+      ],
+      "ocr_text": "[=",
+      "revised_text": "[=",
+      "confidence": 7.4,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_24",
+      "bbox": [
+        413,
+        720,
+        524,
+        796
+      ],
+      "ocr_text": "a",
+      "revised_text": "a",
+      "confidence": 10.8,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_25",
+      "bbox": [
+        902,
+        716,
+        1181,
+        840
+      ],
+      "ocr_text": "の の /",
+      "revised_text": "の の /",
+      "confidence": 37.57,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_26",
+      "bbox": [
+        536,
+        713,
+        752,
+        784
+      ],
+      "ocr_text": "レー クー",
+      "revised_text": "レー クー",
+      "confidence": 15.83,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_27",
+      "bbox": [
+        739,
+        652,
+        915,
+        741
+      ],
+      "ocr_text": "LW",
+      "revised_text": "LW",
+      "confidence": 13.4,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_28",
+      "bbox": [
+        534,
+        649,
+        740,
+        749
+      ],
+      "ocr_text": "了 呈",
+      "revised_text": "了 呈",
+      "confidence": 3.33,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_29",
+      "bbox": [
+        371,
+        644,
+        511,
+        735
+      ],
+      "ocr_text": "レー 7 we 4 1",
+      "revised_text": "レー 7 we 4 1",
+      "confidence": 26.73,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_30",
+      "bbox": [
+        266,
+        438,
+        1154,
+        591
+      ],
+      "ocr_text": "LORDS AE OA A",
+      "revised_text": "LORDS AE OA A",
+      "confidence": 21.6,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_31",
+      "bbox": [
+        964,
+        315,
+        1015,
+        374
+      ],
+      "ocr_text": "/",
+      "revised_text": "/",
+      "confidence": 14.6,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_33",
+      "bbox": [
+        95,
+        258,
+        593,
+        380
+      ],
+      "ocr_text": "ハー セプト の",
+      "revised_text": "ハー セプト の",
+      "confidence": 16.43,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_35",
+      "bbox": [
+        273,
+        93,
+        528,
+        218
+      ],
+      "ocr_text": "PEG",
+      "revised_text": "PEG",
+      "confidence": 8.8,
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_37",
+      "bbox": [
+        21,
+        50,
+        234,
+        236
+      ],
+      "ocr_text": "3",
+      "revised_text": "3",
+      "confidence": 3.2,
+      "type": "text",
+      "role": "sentence"
+    }
+  ]
+}

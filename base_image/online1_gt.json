@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "text_2",
+      "bbox": [
+        0,
+        151,
+        377,
+        296
+      ],
+      "text": "ーー    Pid, 12.33, 4 データ列6. 92. 95 OBALO BLE\nanあわ8で\neyoー2Eno2\n—      WAMRELT AD, MNISATA, My jn)はそのもの\nae                 —_\n|    Sees,    ee a",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_3",
+      "bbox": [
+        73,
+        143,
+        357,
+        178
+      ],
+      "text": "TEES AO ALAR ACTER\nPhd 123.6, FBI [81 82. CORAL ORAS\n> &RHSOEMLHOTLECCALE (MANTEL)",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_8",
+      "bbox": [
+        359,
+        93,
+        550,
+        134
+      ],
+      "text": "にSI\n推定生 ~",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_10",
+      "bbox": [
+        128,
+        76,
+        291,
+        97
+      ],
+      "text": "Pylx) < PXly)P)",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_11",
+      "bbox": [
+        0,
+        70,
+        706,
+        374
+      ],
+      "text": "Pylx) x P(xly)P)                                                                                 デコ\n=     ReER OR)     ors           BARR\n=    Sawnaxeczomenxers         Heziz 「/\n=    『はサイコロの P1224)  ご 4        =]\n人CS           ウタ\nーー 」 watラータだ9の              Map   hone\n          mer                         PA\nーー         fee)",
+      "type": "text",
+      "role": "sentence"
+    }
+  ]
+}

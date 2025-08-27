@@ -1,0 +1,148 @@
+{
+  "items": [
+    {
+      "id": "text_0",
+      "bbox": [
+        58,
+        504,
+        312,
+        567
+      ],
+      "text": "Al// Bcea chery .",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_1",
+      "bbox": [
+        50,
+        417,
+        525,
+        527
+      ],
+      "text": "Cotent のらん",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_2",
+      "bbox": [
+        288,
+        370,
+        359,
+        398
+      ],
+      "text": "CGY",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_3",
+      "bbox": [
+        364,
+        349,
+        555,
+        420
+      ],
+      "text": "CDA",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_4",
+      "bbox": [
+        54,
+        326,
+        282,
+        394
+      ],
+      "text": "BANS yy",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_5",
+      "bbox": [
+        119,
+        294,
+        531,
+        321
+      ],
+      "text": "a",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_6",
+      "bbox": [
+        378,
+        218,
+        535,
+        307
+      ],
+      "text": "DE",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_7",
+      "bbox": [
+        139,
+        209,
+        376,
+        279
+      ],
+      "text": "BOW 7;",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_8",
+      "bbox": [
+        484,
+        114,
+        567,
+        208
+      ],
+      "text": "/",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_9",
+      "bbox": [
+        240,
+        103,
+        492,
+        186
+      ],
+      "text": "のト人ピッ",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_11",
+      "bbox": [
+        75,
+        80,
+        231,
+        181
+      ],
+      "text": "Xz",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_12",
+      "bbox": [
+        210,
+        27,
+        263,
+        48
+      ],
+      "text": "d",
+      "type": "text",
+      "role": "sentence"
+    }
+  ]
+}

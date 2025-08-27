@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "id": "text_8",
+      "bbox": [
+        1162,
+        591,
+        1276,
+        740
+      ],
+      "text": "je",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_9",
+      "bbox": [
+        539,
+        487,
+        763,
+        742
+      ],
+      "text": "人",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_12",
+      "bbox": [
+        606,
+        331,
+        766,
+        462
+      ],
+      "text": "(8)",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_14",
+      "bbox": [
+        1214,
+        308,
+        1264,
+        337
+      ],
+      "text": "7リ",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_22",
+      "bbox": [
+        597,
+        40,
+        772,
+        158
+      ],
+      "text": "人",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_23",
+      "bbox": [
+        0,
+        0,
+        1919,
+        1079
+      ],
+      "text": "%      Ua) ーー       ,\n|        て     et      4)                     N   ルン\n|         94   | A /     ああ の                  | - “fp aT",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_25",
+      "bbox": [
+        456,
+        0,
+        601,
+        122
+      ],
+      "text": "Ky",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_26",
+      "bbox": [
+        259,
+        0,
+        360,
+        268
+      ],
+      "text": "|",
+      "type": "text",
+      "role": "sentence"
+    }
+  ]
+}

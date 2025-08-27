@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "text_17",
+      "bbox": [
+        173,
+        256,
+        262,
+        280
+      ],
+      "text": "っ ou",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_22",
+      "bbox": [
+        31,
+        190,
+        264,
+        217
+      ],
+      "text": "Back propagation method",
+      "type": "text",
+      "role": "sentence"
+    },
+    {
+      "id": "text_24",
+      "bbox": [
+        0,
+        0,
+        789,
+        442
+      ],
+      "text": "0     』",
+      "type": "text",
+      "role": "sentence"
+    }
+  ]
+}
